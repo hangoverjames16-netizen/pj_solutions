@@ -1,0 +1,146 @@
+log_file: logs/check_raid.log
+ssh_user: kaweephs
+ssh_key_path: kaweephat.pem
+interval_seconds: 10800
+sudo_password: qfree
+server_list:
+  - Plaza: Anusorn
+    servers:
+      - host: 172.30.192.10
+        Name: AN01
+      - host: 172.30.192.20
+        Name: AN02
+      - host: 172.30.192.30
+        Name: AN03
+      - host: 172.30.192.40
+        Name: AN04
+      - host: 172.30.192.50
+        Name: AN05
+      - host: 172.30.192.60
+        Name: AN11
+      - host: 172.30.192.70
+        Name: AN12
+      - host: 172.30.192.80
+        Name: AN13
+      - host: 172.30.192.90
+        Name: AN14
+      - host: 172.30.192.100
+        Name: AN15
+  - Plaza: Donmuang
+    servers:
+      - host: 172.30.182.10
+        Name: DM31
+      - host: 172.30.182.20
+        Name: DM32
+      - host: 172.30.182.30
+        Name: DM33
+      - host: 172.30.182.40
+        Name: DM34
+      - host: 172.30.182.50
+        Name: DM35
+      - host: 172.30.182.60
+        Name: DM21
+      - host: 172.30.182.70
+        Name: DM22
+      - host: 172.30.182.80
+        Name: DM23
+      - host: 172.30.182.90
+        Name: DM24
+      - host: 172.30.182.100
+        Name: DM25
+  - Plaza: Laksi
+    servers:
+      - host: 172.30.172.10
+        Name: LK21
+      - host: 172.30.172.20
+        Name: LK22
+      - host: 172.30.172.30
+        Name: LK23
+      - host: 172.30.172.40
+        Name: LK24
+      - host: 172.30.172.50
+        Name: LK01
+      - host: 172.30.172.60
+        Name: LK02
+  - Plaza: Changewattana
+    servers:
+      - host: 172.30.162.10
+        Name: CW21
+      - host: 172.30.162.20
+        Name: CW22
+      - host: 172.30.162.30
+        Name: CW23
+      - host: 172.30.162.40
+        Name: CW31
+      - host: 172.30.162.50
+        Name: CW32
+  - Plaza: Bangkhen
+    servers:
+      - host: 172.30.152.10
+        Name: BK01
+      - host: 172.30.152.20
+        Name: BK02
+  - Plaza: Ratchadaphisek
+    servers:
+      - host: 172.30.142.10
+        Name: RP01
+      - host: 172.30.142.20
+        Name: RP02
+      - host: 172.30.142.30
+        Name: RP03
+      - host: 172.30.142.40
+        Name: RP11
+      - host: 172.30.142.50
+        Name: RP12
+      - host: 172.30.142.60
+        Name: RP13
+  - Plaza: Ladprao
+    servers:
+      - host: 172.30.132.10
+        Name: LP21
+      - host: 172.30.132.20
+        Name: LP22
+      - host: 172.30.132.30
+        Name: LP23
+      - host: 172.30.132.40
+        Name: LP01
+      - host: 172.30.132.50
+        Name: LP02
+      - host: 172.30.132.60
+        Name: LP03
+      - host: 172.30.132.70
+        Name: LP04
+  - Plaza: Sutthisan
+    servers:
+      - host: 172.30.122.10
+        Name: SS01
+      - host: 172.30.122.20
+        Name: SS02
+      - host: 172.30.122.30
+        Name: SS03
+  - Plaza: Dindaeng
+    servers:
+      - host: 172.30.112.10
+        Name: DD11
+      - host: 172.30.112.20
+        Name: DD12
+      - host: 172.30.112.30
+        Name: DD13
+      - host: 172.30.112.40
+        Name: DD14
+      - host: 172.30.112.50
+        Name: DD15
+      - host: 172.30.112.60
+        Name: DD16
+      - host: 172.30.112.70
+        Name: DD01
+      - host: 172.30.112.80
+        Name: DD02
+      - host: 172.30.112.90
+        Name: DD03
+      - host: 172.30.112.100
+        Name: DD04
+      - host: 172.30.112.110
+        Name: DD05
+      - host: 172.30.112.120
+        Name: DD06
